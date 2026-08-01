@@ -4,6 +4,7 @@ A responsive Cinema Seat Selector web application built using HTML, CSS, and Jav
 This project allows users to select movie seats, view ticket prices, and calculate the total amount dynamically.
 
 ![Cinema Seat Selector Screenshot](screenshot.jpeg)
+![Cinema Seat Selector Screenshot](screenshot1.jpeg)
 
 ## 🚀 Features
 
