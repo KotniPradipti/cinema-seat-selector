@@ -1,0 +1,165 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0F172A,#1E293B,#312E81);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    color:white;
+}
+
+.background{
+    position:fixed;
+    inset:0;
+    background:url("Assets/krists-luhaers-AtPWnYNDJnM-unsplash.jpg") center/cover;
+    filter:blur(8px) brightness(.25);
+    z-index:-1;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    background:rgba(18,18,30,.75);
+    backdrop-filter:blur(15px);
+    padding:35px;
+    border-radius:20px;
+    border:2px solid rgba(139,92,246,.4);
+    box-shadow:0 20px 40px rgba(0,0,0,.5);
+}
+
+h1{
+    text-align:center;
+    font-size:42px;
+    color:#A855F7;
+    text-shadow:0 0 20px rgba(168,85,247,.8);
+}
+
+.tagline{
+    text-align:center;
+    color:#38BDF8;
+    margin-top:8px;
+    margin-bottom:25px;
+    font-size:18px;
+}
+
+.screen{
+    background:linear-gradient(to right,#38BDF8,#06B6D4);
+    color:white;
+    text-align:center;
+    padding:15px;
+    border-radius:12px;
+    margin:25px 0;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.row{
+    display:flex;
+    justify-content:center;
+}
+
+.seat{
+    width:38px;
+    height:38px;
+    margin:7px;
+    border-radius:10px;
+    background:#64748B;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.seat:hover{
+    transform:scale(1.15);
+}
+
+.seat.selected{
+    background:#A855F7;
+    box-shadow:0 0 12px #A855F7;
+}
+
+.seat.unavailable{
+    background:#EF4444;
+    cursor:not-allowed;
+}
+
+.legend{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin:30px 0;
+}
+
+.legend-item{
+    display:flex;
+    align-items:center;
+}
+
+.legend-item div{
+    width:18px;
+    height:18px;
+    margin-right:8px;
+    border-radius:4px;
+}
+
+.static-available{
+    background:#64748B;
+}
+
+.static-selected{
+    background:#A855F7;
+}
+
+.static-unavailable{
+    background:#EF4444;
+}
+
+.summary{
+    text-align:center;
+    margin-top:25px;
+    font-size:20px;
+}
+
+.summary span{
+    color:#FFD700;
+    font-weight:bold;
+}
+
+.btn{
+    display:block;
+    margin:30px auto 0;
+    background:linear-gradient(45deg,#8B5CF6,#06B6D4);
+    color:white;
+    border:none;
+    padding:15px 40px;
+    border-radius:50px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(6,182,212,.5);
+}
+
+.footer{
+    margin-top:30px;
+    text-align:center;
+    font-size:14px;
+    color:#CBD5E1;
+}
+
+.footer .designed-by{
+    color:#38BDF8;
+    margin-top:8px;
+    font-weight:bold;
+}
